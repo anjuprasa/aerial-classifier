@@ -1,0 +1,8 @@
+              precision    recall  f1-score   support
+
+        bird     0.9467    0.9816    0.9638       217
+       drone     0.9816    0.9467    0.9638       225
+
+    accuracy                         0.9638       442
+   macro avg     0.9641    0.9641    0.9638       442
+weighted avg     0.9644    0.9638    0.9638       442

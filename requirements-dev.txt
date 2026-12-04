@@ -1,0 +1,15 @@
+# Python 3.10 - 3.12 recommended (TensorFlow does not support 3.13 yet on most platforms)
+tensorflow>=2.16,<2.21
+ultralytics>=8.3.0
+streamlit>=1.35
+numpy
+pandas
+pillow
+scikit-learn
+matplotlib
+seaborn
+pyyaml
+opencv-python-headless
+python-docx
+pytest
+jupyter

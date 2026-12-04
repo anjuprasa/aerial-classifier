@@ -1,0 +1,5 @@
+model,train_time_min,params,epochs_run,train_val_acc_gap,val_accuracy,val_precision,val_recall,val_f1,val_roc_auc,test_accuracy,test_precision,test_recall,test_f1,test_roc_auc
+ResNet50,9.04,23589761,2,-0.0427,0.9751,0.9612,0.9911,0.9759,0.9984,0.9628,0.93,0.9894,0.9588,0.9983
+EfficientNetB0,3.56,4050852,2,-0.034,0.9638,0.9816,0.9467,0.9638,0.9965,0.9674,0.978,0.9468,0.9622,0.9903
+MobileNetV2,2.6,2259265,2,-0.0314,0.9593,0.9442,0.9778,0.9607,0.9918,0.9628,0.9388,0.9787,0.9583,0.9983
+custom,8.93,1208161,1,0.1529,0.491,0.0,0.0,0.0,0.5571,0.5628,0.0,0.0,0.0,0.5776

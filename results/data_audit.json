@@ -1,0 +1,32 @@
+{
+  "counts": {
+    "train": {
+      "bird": 1414,
+      "drone": 1248
+    },
+    "valid": {
+      "bird": 217,
+      "drone": 225
+    },
+    "test": {
+      "bird": 121,
+      "drone": 94
+    }
+  },
+  "corrupt": [],
+  "non_rgb": 0,
+  "sizes": {
+    "416x416": 3319
+  },
+  "exact_duplicates_within_split": 0,
+  "exact_duplicates_across_splits": 0,
+  "label_conflicts": [],
+  "leakage_by_source_name": 0,
+  "tiny_images": [],
+  "blank_images": [],
+  "class_totals": {
+    "bird": 1752,
+    "drone": 1567
+  },
+  "imbalance_ratio": 1.118
+}
